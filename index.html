@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080D19" />
+  <meta name="description"
+    content="Personal portfolio of Dhanushia R, a first-year B.E. Computer Science and Engineering student at KPR Institute of Engineering and Technology, Coimbatore." />
+  <meta name="author" content="Dhanushia R" />
+  <meta property="og:title" content="Dhanushia R | Computer Science &amp; Engineering Student" />
+  <meta property="og:description"
+    content="Explore the education, programming languages, projects, participation certificates, and contact details of Dhanushia R." />
+  <meta property="og:type" content="website" />
+
+  <title>Dhanushia R — CSE Student &amp; Developer Portfolio</title>
+
+  <!-- DR. Monogram Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080D19'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%23A78BFA' stroke-opacity='0.65' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%23F8FAFC'%3EDR%3Ctspan fill='%23D4B483'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono + Tamil & Kannada script support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Kannada:wght@500;600&family=Noto+Sans+Tamil:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- Accessible skip link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top scroll progress indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Ambient layered background (grid + subtle radial glows + floating orbs) -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow--lavender"></div>
+    <div class="bg-glow bg-glow--blue"></div>
+    <div class="bg-glow bg-glow--gold"></div>
+  </div>
+
+  <!-- ======================================================================
+       FLOATING GLASS NAVIGATION BAR
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="Dhanushia R - Home">
+        <span class="brand__monogram">DR<span class="brand__dot">.</span></span>
+        <span class="brand__name">Dhanushia R</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="navMenu">
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-list" role="list">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li><a class="nav-link" href="#achievements">Achievements</a></li>
+          <li><a class="nav-link" href="#languages">Languages</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <!-- Mobile backdrop overlay -->
+    <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+  </header>
+
+  <!-- ======================================================================
+       MAIN CONTENT
+       ====================================================================== -->
+  <main id="main-content">
+
+    <!-- --------------------------------------------------------------------
+         HERO SECTION
+         -------------------------------------------------------------------- -->
+    <section class="hero section-anchor" id="home" aria-label="Introduction">
+      <div class="container hero__grid">
+        <!-- Left column: intro, name, title, description, actions, socials -->
+        <div class="hero__content">
+          <div class="eyebrow hero-reveal" style="--delay: 0ms">
+            <span class="eyebrow__pulse" aria-hidden="true"></span>
+            <span class="mono-label">HELLO, WELCOME TO MY PORTFOLIO</span>
+          </div>
+
+          <h1 class="hero__name hero-reveal" style="--delay: 80ms">
+            <span class="gradient-text">Dhanushia R</span>
+          </h1>
+
+          <p class="hero__role hero-reveal" style="--delay: 150ms">
+            Computer Science and Engineering Student
+          </p>
+
+          <p class="hero__tagline hero-reveal" style="--delay: 210ms">
+            <span>Learning.</span>
+            <span class="hero__tagline-sep" aria-hidden="true"></span>
+            <span>Building.</span>
+            <span class="hero__tagline-sep" aria-hidden="true"></span>
+            <span>Innovating.</span>
+          </p>
+
+          <p class="hero__description hero-reveal" style="--delay: 270ms">
+            Hello! I&rsquo;m Dhanushia R, a Computer Science and Engineering student at KPR
+            Institute of Engineering and Technology, Coimbatore. I am passionate about
+            programming, problem-solving and exploring new technologies. I enjoy learning new
+            concepts and developing practical projects that help me improve my technical
+            knowledge.
+          </p>
+
+          <div class="hero__actions hero-reveal" style="--delay: 340ms">
+            <a href="#projects" class="btn btn--primary">
+              <span>Explore My Work</span>
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#certifications" class="btn btn--secondary">
+              <span>View Certificates</span>
+            </a>
+            <a href="#contact" class="btn btn--ghost">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero__socials hero-reveal" style="--delay: 410ms">
+            <span class="hero__socials-label">Connect</span>
+            <span class="hero__socials-line" aria-hidden="true"></span>
+            <a href="https://github.com/rdhanushia" target="_blank" rel="noopener noreferrer" class="social-icon"
+              aria-label="Dhanushia R on GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/dhanushia-r-07a02a431?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
+              target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Dhanushia R on LinkedIn"
+              title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right column: editorial portrait frame with original photograph -->
+        <div class="hero__visual hero-reveal" style="--delay: 220ms">
+          <div class="portrait-stage">
+            <!-- Decorative offset gold frame & subtle geometric corner accents -->
+            <div class="portrait-frame-accent" aria-hidden="true"></div>
+            <div class="portrait-ambient-glow" aria-hidden="true"></div>
+            <div class="portrait-geo portrait-geo--dots" aria-hidden="true"></div>
+            <span class="portrait-corner portrait-corner--tl" aria-hidden="true"></span>
+            <span class="portrait-corner portrait-corner--br" aria-hidden="true"></span>
+
+            <!--
+              UPDATE PROFILE PHOTOGRAPH:
+              Replace assets/images/profile.jpg with your preferred portrait photo.
+              Natural aspect ratio is 3:4 so the original appearance is preserved.
+            -->
+            <figure class="portrait-card">
+              <img src="assets/images/profile.jpg"
+                alt="Professional portrait photograph of Dhanushia R, Computer Science and Engineering student"
+                class="portrait-card__img" width="1086" height="1448" loading="eager" decoding="async"
+                data-fallback-target="profileFallback" />
+              <div class="image-fallback image-fallback--portrait" id="profileFallback" hidden>
+                <div class="image-fallback__badge">DR.</div>
+                <p class="image-fallback__title">Portrait Unavailable</p>
+              </div>
+            </figure>
+
+            <!-- Floating batch badge -->
+            <div class="hero-badge">
+              <span class="hero-badge__dot" aria-hidden="true"></span>
+              <span>CSE Student &bull; Batch of 2030</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle scroll-down indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-indicator__text">Scroll</span>
+        <span class="scroll-indicator__track" aria-hidden="true">
+          <span class="scroll-indicator__thumb"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- --------------------------------------------------------------------
+         01. ABOUT ME SECTION (Bento Grid)
+         -------------------------------------------------------------------- -->
+    <section class="section section-anchor" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-meta">
+            <span class="section-number">01</span>
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="mono-label">ABOUT ME</span>
+          </div>
+          <h2 class="section-title" id="about-heading">Get to Know Me</h2>
+        </header>
+
+        <div class="bento-grid">
+          <!-- Primary narrative card -->
+          <article class="glass-card bento-card bento-card--bio reveal" data-spotlight>
+            <div class="bento-card__top">
+              <span class="card-chip">Introduction</span>
+              <span class="bento-card__mark mono-label">KPRIET &bull; COIMBATORE</span>
+            </div>
+            <div class="about-prose">
+              <p>
+                I am Dhanushia R, currently pursuing my first year of B.E. Computer Science and
+                Engineering at KPR Institute of Engineering and Technology, Coimbatore.
+              </p>
+              <p>
+                I have a strong academic background and an interest in programming and technology.
+                I enjoy learning programming languages such as C, Python and C++.
+              </p>
+              <p>
+                I am interested in improving my programming knowledge, developing problem-solving
+                abilities and building practical projects.
+              </p>
+              <p>
+                I believe in continuous learning and gaining experience through hands-on
+                activities. I am enthusiastic about exploring new technologies and developing my
+                knowledge to become a skilled technology professional.
+              </p>
+            </div>
+          </article>
+
+          <!-- Personal information card -->
+          <aside class="glass-card bento-card bento-card--info reveal" data-spotlight aria-label="Personal Information">
+            <div class="bento-card__top">
+              <span class="card-chip card-chip--blue">Profile Details</span>
+            </div>
+            <dl class="info-list">
+              <div class="info-item">
+                <span class="info-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M5 20a7 7 0 0 1 14 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <div>
+                  <dt>Name</dt>
+                  <dd>Dhanushia R</dd>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="3" y="4" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <div>
+                  <dt>Department</dt>
+                  <dd>Computer Science and Engineering</dd>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M3 9.5 12 5l9 4.5-9 4.5L3 9.5Z" stroke="currentColor" stroke-width="1.7"
+                      stroke-linejoin="round" />
+                    <path d="M7 11.5V16c0 1.4 2.2 2.5 5 2.5s5-1.1 5-2.5v-4.5" stroke="currentColor" stroke-width="1.7"
+                      stroke-linecap="round" />
+                  </svg>
+                </span>
+                <div>
+                  <dt>College</dt>
+                  <dd>KPR Institute of Engineering and Technology</dd>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="3.5" y="5" width="17" height="15.5" rx="2" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M8 3v4M16 3v4M3.5 10h17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <div>
+                  <dt>Current Year</dt>
+                  <dd>First Year</dd>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-item__icon info-item__icon--gold" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M12 7.5v5l3.2 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <div>
+                  <dt>Expected Graduation</dt>
+                  <dd class="gold-text">2030</dd>
+                </div>
+              </div>
+            </dl>
+          </aside>
+
+          <!-- Compact academic highlight tile (factual, from Education section) -->
+          <div class="glass-card bento-card bento-card--highlight reveal" data-spotlight>
+            <span class="mono-label bento-card__label">ACADEMIC FOUNDATION</span>
+            <div class="stat-pair">
+              <div class="stat-pair__item">
+                <span class="stat-pair__value gold-text">99.2%</span>
+                <span class="stat-pair__meta">HSC Score</span>
+              </div>
+              <span class="stat-pair__divider" aria-hidden="true"></span>
+              <div class="stat-pair__item">
+                <span class="stat-pair__value gold-text">98.7%</span>
+                <span class="stat-pair__meta">SSLC Score</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Compact focus tile (factual, from About text) -->
+          <div class="glass-card bento-card bento-card--focus reveal" data-spotlight>
+            <span class="mono-label bento-card__label">MINDSET &amp; APPROACH</span>
+            <p class="bento-card__quote">
+              Continuous learning through hands-on projects, steady problem-solving, and curiosity
+              for emerging technology.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------------------------------
+         02. EDUCATION SECTION (Vertical Academic Timeline)
+         -------------------------------------------------------------------- -->
+    <section class="section section--tinted section-anchor" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-meta">
+            <span class="section-number">02</span>
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="mono-label">EDUCATION</span>
+          </div>
+          <h2 class="section-title" id="education-heading">My Academic Journey</h2>
+        </header>
+
+        <div class="timeline">
+          <div class="timeline__line" aria-hidden="true"></div>
+
+          <!-- Stage 1: College Education -->
+          <article class="timeline-item reveal">
+            <div class="timeline-item__node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M3 9.5 12 5l9 4.5-9 4.5L3 9.5Z" stroke="currentColor" stroke-width="1.8"
+                  stroke-linejoin="round" />
+                <path d="M7 11.5V16c0 1.4 2.2 2.5 5 2.5s5-1.1 5-2.5v-4.5" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="glass-card timeline-card" data-spotlight>
+              <div class="timeline-card__header">
+                <div>
+                  <span class="card-chip">College Education</span>
+                  <h3 class="timeline-card__title">KPR Institute of Engineering and Technology</h3>
+                  <p class="timeline-card__location">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor"
+                        stroke-width="1.7" />
+                      <circle cx="12" cy="10" r="2.3" stroke="currentColor" stroke-width="1.7" />
+                    </svg>
+                    Coimbatore, Tamil Nadu.
+                  </p>
+                </div>
+                <div class="timeline-card__badge">
+                  <span class="timeline-card__badge-label">Expected Graduation</span>
+                  <span class="timeline-card__year gold-text">2030</span>
+                </div>
+              </div>
+              <p class="timeline-card__degree">
+                Bachelor of Engineering &ndash; Computer Science and Engineering.
+              </p>
+              <div class="timeline-card__meta">
+                <span class="meta-pill">Current Year: First Year</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Stage 2: Higher Secondary Education -->
+          <article class="timeline-item reveal">
+            <div class="timeline-item__node timeline-item__node--gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 19.5V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13.5l-8-3-8 3Z" stroke="currentColor"
+                  stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="glass-card timeline-card" data-spotlight>
+              <div class="timeline-card__header">
+                <div>
+                  <span class="card-chip card-chip--gold">Higher Secondary Education (HSC)</span>
+                  <h3 class="timeline-card__title">Bharathi Matric Higher Secondary School</h3>
+                  <p class="timeline-card__location">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor"
+                        stroke-width="1.7" />
+                      <circle cx="12" cy="10" r="2.3" stroke="currentColor" stroke-width="1.7" />
+                    </svg>
+                    Vijayamangalam, Erode, Tamil Nadu.
+                  </p>
+                </div>
+                <div class="timeline-card__score" aria-label="Percentage 99.2 percent">
+                  <span class="timeline-card__score-value gold-text">99.2<span
+                      class="timeline-card__pct">%</span></span>
+                  <span class="timeline-card__score-label">Percentage</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Stage 3: Secondary Education -->
+          <article class="timeline-item reveal">
+            <div class="timeline-item__node timeline-item__node--gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21V5.5Z" stroke="currentColor"
+                  stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M6.5 19H20" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+            </div>
+            <div class="glass-card timeline-card" data-spotlight>
+              <div class="timeline-card__header">
+                <div>
+                  <span class="card-chip card-chip--gold">Secondary Education (SSLC)</span>
+                  <h3 class="timeline-card__title">Bharathi Matric Higher Secondary School</h3>
+                  <p class="timeline-card__location">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor"
+                        stroke-width="1.7" />
+                      <circle cx="12" cy="10" r="2.3" stroke="currentColor" stroke-width="1.7" />
+                    </svg>
+                    Vijayamangalam, Erode, Tamil Nadu.
+                  </p>
+                </div>
+                <div class="timeline-card__score" aria-label="Percentage 98.7 percent">
+                  <span class="timeline-card__score-value gold-text">98.7<span
+                      class="timeline-card__pct">%</span></span>
+                  <span class="timeline-card__score-label">Percentage</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------------------------------
+         03. TECHNICAL SKILLS SECTION (ONLY C, Python, C++)
+         -------------------------------------------------------------------- -->
+    <section class="section section-anchor" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-meta">
+            <span class="section-number">03</span>
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="mono-label">MY SKILLS</span>
+          </div>
+          <h2 class="section-title" id="skills-heading">Programming Languages</h2>
+        </header>
+
+        <div class="skills-grid">
+          <!-- Skill 01: C Programming -->
+          <article class="glass-card skill-card reveal" data-spotlight>
+            <div class="skill-card__icon skill-card__icon--c" aria-hidden="true">
+              <!-- Official-style C language hexagonal emblem -->
+              <svg viewBox="0 0 64 64" fill="none">
+                <path d="M32 4 56 17.8v28.4L32 60 8 46.2V17.8L32 4Z" fill="#659AD2" fill-opacity="0.18" stroke="#60A5FA"
+                  stroke-width="2.2" stroke-linejoin="round" />
+                <path d="M42.8 25.3A13.5 13.5 0 1 0 42.8 38.7" stroke="#F8FAFC" stroke-width="5.6"
+                  stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="mono-label skill-card__index">01</span>
+            <h3 class="skill-card__title">C Programming</h3>
+          </article>
+
+          <!-- Skill 02: Python -->
+          <article class="glass-card skill-card reveal" data-spotlight>
+            <div class="skill-card__icon skill-card__icon--python" aria-hidden="true">
+              <!-- Accurate Python dual-snake logo -->
+              <svg viewBox="0 0 64 64" fill="none">
+                <path
+                  d="M31.8 8C20.1 8 20.8 13.1 20.8 13.1v5.3h11.3v1.6H16.3S8.7 19.1 8.7 31.1c0 12 6.6 11.6 6.6 11.6h3.9v-5.6s-.2-6.6 6.5-6.6h11.2s6.3.1 6.3-6.1V14.1S44.1 8 31.8 8Zm-6.2 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z"
+                  fill="#60A5FA" />
+                <path
+                  d="M32.2 56c11.7 0 11-5.1 11-5.1v-5.3H31.9V44h15.8s7.6.9 7.6-11.1c0-12-6.6-11.6-6.6-11.6h-3.9v5.6s.2 6.6-6.5 6.6H27.1s-6.3-.1-6.3 6.1v10.3S19.9 56 32.2 56Zm6.2-3.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"
+                  fill="#D4B483" />
+              </svg>
+            </div>
+            <span class="mono-label skill-card__index">02</span>
+            <h3 class="skill-card__title">Python</h3>
+          </article>
+
+          <!-- Skill 03: C++ -->
+          <article class="glass-card skill-card reveal" data-spotlight>
+            <div class="skill-card__icon skill-card__icon--cpp" aria-hidden="true">
+              <!-- Official-style C++ hexagonal emblem -->
+              <svg viewBox="0 0 64 64" fill="none">
+                <path d="M32 4 56 17.8v28.4L32 60 8 46.2V17.8L32 4Z" fill="#A78BFA" fill-opacity="0.18" stroke="#A78BFA"
+                  stroke-width="2.2" stroke-linejoin="round" />
+                <path d="M32.4 25.4A11.5 11.5 0 1 0 32.4 38.6" stroke="#F8FAFC" stroke-width="4.8"
+                  stroke-linecap="round" />
+                <path d="M38.5 29.2v5.6M35.7 32h5.6M46.5 29.2v5.6M43.7 32h5.6" stroke="#A78BFA" stroke-width="2.6"
+                  stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="mono-label skill-card__index">03</span>
+            <h3 class="skill-card__title">C++</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------------------------------
+         04. PROJECTS SECTION
+         -------------------------------------------------------------------- -->
+    <section class="section section--tinted section-anchor" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-meta">
+            <span class="section-number">04</span>
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="mono-label">MY PROJECTS</span>
+          </div>
+          <h2 class="section-title" id="projects-heading">From Ideas to Innovation</h2>
+          <p class="section-subtitle">
+            A collection of projects and practical experiences that reflect my interest in
+            technology, innovation and continuous learning.
+          </p>
+        </header>
+
+        <div class="projects-grid">
+          <!-- PROJECT 01: RESCUELINK (Blue & Teal theme, text-based card, NO image/placeholder) -->
+          <article class="glass-card project-card project-card--rescuelink reveal" data-spotlight>
+            <div class="project-card__accent-bar" aria-hidden="true"></div>
+            <div class="project-card__body project-card__body--text-only">
+              <div class="project-card__top">
+                <span class="project-num mono-label">01</span>
+                <span class="project-badge project-badge--teal">Hardware Innovation</span>
+              </div>
+
+              <div class="rescuelink-emblem" aria-hidden="true">
+                <span class="rescuelink-emblem__icon">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor"
+                      stroke-width="1.8" />
+                    <circle cx="12" cy="10" r="2.2" fill="currentColor" />
+                  </svg>
+                </span>
+                <span class="rescuelink-emblem__wave">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M8.5 15.5a5 5 0 0 1 0-7M15.5 8.5a5 5 0 0 1 0 7M5.5 18.5a9.2 9.2 0 0 1 0-13M18.5 5.5a9.2 9.2 0 0 1 0 13"
+                      stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                    <circle cx="12" cy="12" r="1.8" fill="currentColor" />
+                  </svg>
+                </span>
+                <span class="rescuelink-emblem__meta">
+                  <span class="mono-label">TWO-WAY SOS CONCEPT</span>
+                  <span class="rescuelink-emblem__sub">KPRIET Fusion &bull; Team: The Sparkers</span>
+                </span>
+              </div>
+
+              <p class="project-card__category">
+                Hardware Innovation / Disaster Management / Hackathon Project
+              </p>
+
+              <h3 class="project-card__title">
+                RescueLink &ndash; Smart Flood Victim Location and Acknowledgement System
+              </h3>
+
+              <div class="project-callout">
+                <span class="mono-label">PROBLEM STATEMENT</span>
+                <p>Flood Victims Are Hard to Locate.</p>
+              </div>
+
+              <p class="project-card__excerpt">
+                A hardware-based emergency communication concept developed during a 24-hour
+                hardware hackathon, combining Arduino Uno, GPS tracking, and GSM communication to
+                support two-way SOS acknowledgement during flood disasters.
+              </p>
+
+              <ul class="project-card__tags" aria-label="Project details">
+                <li>KPRIET Fusion</li>
+                <li>Safety &amp; Disaster Mgmt</li>
+                <li>Team: The Sparkers</li>
+              </ul>
+
+              <div class="project-card__footer">
+                <button type="button" class="btn btn--project btn--project-teal" data-open-project="rescuelink">
+                  <span>View Project</span>
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02: PLASTIC PAVER BLOCKS AND ACOUSTIC PANELS (Green & Gold theme, text-based card) -->
+          <article class="glass-card project-card project-card--paver reveal" data-spotlight>
+            <div class="project-card__accent-bar" aria-hidden="true"></div>
+            <div class="project-card__body project-card__body--text-only">
+              <div class="project-card__top">
+                <span class="project-num mono-label">02</span>
+                <span class="project-badge project-badge--green">Project Expo</span>
+              </div>
+
+              <div class="project-emblem project-emblem--paver" aria-hidden="true">
+                <span class="project-emblem__icon project-emblem__icon--green">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 7.5 12 3l8 4.5-8 4.5-8-4.5Z" stroke="currentColor" stroke-width="1.8"
+                      stroke-linejoin="round" />
+                    <path d="M4 12.5 12 17l8-4.5M4 16.5 12 21l8-4.5" stroke="currentColor" stroke-width="1.8"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="project-emblem__meta">
+                  <span class="mono-label">PROJECT EXPO &bull; 2026</span>
+                  <span class="project-emblem__sub">KPR Institute of Engineering &amp; Tech</span>
+                </span>
+              </div>
+
+              <p class="project-card__category">Project Expo / Academic Project</p>
+
+              <h3 class="project-card__title">Plastic Paver Blocks and Acoustic Panels</h3>
+
+              <p class="project-card__excerpt">
+                Participated in the Project Expo at KPR Institute of Engineering and Technology
+                with the project titled Plastic Paver Blocks and Acoustic Panels.
+              </p>
+
+              <dl class="project-meta-list">
+                <div>
+                  <dt>Department</dt>
+                  <dd>Department of Science and Humanities</dd>
+                </div>
+                <div>
+                  <dt>Date</dt>
+                  <dd>8 September 2026</dd>
+                </div>
+                <div>
+                  <dt>Recognition</dt>
+                  <dd class="gold-text">Participation</dd>
+                </div>
+              </dl>
+
+              <div class="project-card__footer">
+                <button type="button" class="btn btn--project btn--project-green" data-open-project="plastic-paver">
+                  <span>View Project</span>
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 03: NEXORA (Purple & Indigo theme) -->
+          <article class="glass-card project-card project-card--nexora reveal" data-spotlight>
+            <div class="project-card__accent-bar" aria-hidden="true"></div>
+            <div class="project-card__body project-card__body--text-only">
+              <div class="project-card__top">
+                <span class="project-num mono-label">03</span>
+                <span class="project-badge project-badge--purple">Technical Presentation</span>
+              </div>
+
+              <div class="project-emblem project-emblem--nexora" aria-hidden="true">
+                <div class="nexora-mini-mark">
+                  <span class="nexora-mini-mark__ring"></span>
+                  <span class="nexora-mini-mark__core">N</span>
+                </div>
+                <span class="project-emblem__meta">
+                  <span class="mono-label">TECH TALKS &bull; INVICTUS &rsquo;26</span>
+                  <span class="project-emblem__sub">Government College of Technology</span>
+                </span>
+              </div>
+
+              <p class="project-card__category">Technical Presentation / Innovation</p>
+
+              <h3 class="project-card__title">NEXORA</h3>
+
+              <p class="project-card__excerpt">
+                An innovative concept presented at Tech Talks during INVICTUS &rsquo;26, a National
+                Level Technical Symposium held at Government College of Technology, Coimbatore.
+              </p>
+
+              <dl class="project-meta-list">
+                <div>
+                  <dt>Event</dt>
+                  <dd>Tech Talks &ndash; INVICTUS &rsquo;26</dd>
+                </div>
+                <div>
+                  <dt>Date</dt>
+                  <dd>8 October 2026</dd>
+                </div>
+                <div>
+                  <dt>Recognition</dt>
+                  <dd class="gold-text">Certificate of Participation</dd>
+                </div>
+              </dl>
+
+              <div class="project-card__footer">
+                <button type="button" class="btn btn--project btn--project-purple" data-open-project="nexora">
+                  <span>View Project</span>
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------------------------------
+         05. CERTIFICATIONS SECTION (All 3 uploaded participation certificates)
+         -------------------------------------------------------------------- -->
+    <section class="section section-anchor" id="certifications" aria-labelledby="certifications-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-meta">
+            <span class="section-number">05</span>
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="mono-label">CERTIFICATIONS</span>
+          </div>
+          <h2 class="section-title" id="certifications-heading">Learning Beyond the Classroom</h2>
+        </header>
+
+        <div class="certificates-grid">
+          <!-- CERTIFICATE 01: TECH TALKS - INVICTUS '26 -->
+          <article class="glass-card cert-card reveal" data-spotlight>
+            <!--
+              UPDATE CERTIFICATE 01 IMAGE:
+              Replace assets/certificates/tech-talks.jpg with the original certificate image.
+            -->
+            <button type="button" class="cert-card__preview" data-open-certificate="0"
+              aria-label="Enlarge Certificate of Participation for Tech Talks – INVICTUS '26">
+              <img src="assets/certificates/tech-talks.jpg"
+                alt="Original Certificate of Participation awarded to Dhanushia R for Tech Talks at INVICTUS '26, Government College of Technology, Coimbatore, dated 8 October 2026"
+                width="1080" height="762" loading="lazy" decoding="async" data-fallback-target="certFallback1" />
+              <div class="image-fallback image-fallback--cert" id="certFallback1" hidden>
+                <p class="image-fallback__title">Certificate Unavailable</p>
+              </div>
+              <span class="cert-card__zoom-hint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="m16 16 4.5 4.5M11 8.2v5.6M8.2 11h5.6" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" />
+                </svg>
+                Click to enlarge
+              </span>
+            </button>
+
+            <div class="cert-card__body">
+              <div class="cert-card__meta">
+                <span class="card-chip card-chip--gold">Certificate of Participation</span>
+                <span class="mono-label cert-card__date">8 October 2026</span>
+              </div>
+
+              <h3 class="cert-card__title">Tech Talks &ndash; INVICTUS &rsquo;26</h3>
+              <p class="cert-card__event">INVICTUS &rsquo;26 &ndash; National Level Technical Symposium</p>
+
+              <dl class="cert-card__details">
+                <div>
+                  <dt>Institution</dt>
+                  <dd>Government College of Technology, Coimbatore</dd>
+                </div>
+                <div>
+                  <dt>Organized by</dt>
+                  <dd>Mechanical Engineering Association, Department of Mechanical Engineering</dd>
+                </div>
+                <div>
+                  <dt>Recognition</dt>
+                  <dd>Certificate of Participation</dd>
+                </div>
+              </dl>
+
+              <button type="button" class="btn btn--secondary btn--sm" data-open-certificate="0">
+                <svg class="btn__icon btn__icon--lead" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>View Certificate</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- CERTIFICATE 02: PROJECT EXPO -->
+          <article class="glass-card cert-card reveal" data-spotlight>
+            <!--
+              UPDATE CERTIFICATE 02 IMAGE:
+              Replace assets/certificates/project-expo.jpg with the original certificate image.
+            -->
+            <button type="button" class="cert-card__preview" data-open-certificate="1"
+              aria-label="Enlarge Certificate of Participation for Project Expo – Plastic Paver Blocks and Acoustic Panels">
+              <img src="assets/certificates/project-expo.jpg"
+                alt="Original Certificate of Participation awarded to Dhanushia R for the Project Expo project Plastic Paver Blocks and Acoustic Panels at KPR Institute of Engineering and Technology, dated 8 September 2026"
+                width="712" height="500" loading="lazy" decoding="async" data-fallback-target="certFallback2" />
+              <div class="image-fallback image-fallback--cert" id="certFallback2" hidden>
+                <p class="image-fallback__title">Certificate Unavailable</p>
+              </div>
+              <span class="cert-card__zoom-hint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="m16 16 4.5 4.5M11 8.2v5.6M8.2 11h5.6" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" />
+                </svg>
+                Click to enlarge
+              </span>
+            </button>
+
+            <div class="cert-card__body">
+              <div class="cert-card__meta">
+                <span class="card-chip card-chip--gold">Certificate of Participation</span>
+                <span class="mono-label cert-card__date">8 September 2026</span>
+              </div>
+
+              <h3 class="cert-card__title">Project Expo</h3>
+              <p class="cert-card__event">Plastic Paver Blocks and Acoustic Panels</p>
+
+              <dl class="cert-card__details">
+                <div>
+                  <dt>Institution</dt>
+                  <dd>KPR Institute of Engineering and Technology</dd>
+                </div>
+                <div>
+                  <dt>Department</dt>
+                  <dd>Department of Science and Humanities</dd>
+                </div>
+                <div>
+                  <dt>Recognition</dt>
+                  <dd>Certificate of Participation</dd>
+                </div>
+              </dl>
+
+              <button type="button" class="btn btn--secondary btn--sm" data-open-certificate="1">
+                <svg class="btn__icon btn__icon--lead" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>View Certificate</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- CERTIFICATE 03: FUSION 2026 - 24-HOURS HARDWARE HACKATHON -->
+          <article class="glass-card cert-card reveal" data-spotlight>
+            <!--
+              UPDATE CERTIFICATE 03 IMAGE:
+              Replace assets/certificates/fusion-2026.jpg with the original certificate image.
+            -->
+            <button type="button" class="cert-card__preview" data-open-certificate="2"
+              aria-label="Enlarge Certificate of Participation for FUSION 2026 – 24-Hours Hardware Hackathon">
+              <img src="assets/certificates/fusion-2026.jpg"
+                alt="Original Certificate of Participation awarded to Dhanushia for FUSION 2026 – 24-Hours Hardware Hackathon on Theme 6 – Safety, Security and Disaster Management at KPR Institute of Engineering and Technology, dated 04 – 05 December 2026"
+                width="712" height="504" loading="lazy" decoding="async" data-fallback-target="certFallback3" />
+              <div class="image-fallback image-fallback--cert" id="certFallback3" hidden>
+                <p class="image-fallback__title">Certificate Unavailable</p>
+              </div>
+              <span class="cert-card__zoom-hint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="m16 16 4.5 4.5M11 8.2v5.6M8.2 11h5.6" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" />
+                </svg>
+                Click to enlarge
+              </span>
+            </button>
+
+            <div class="cert-card__body">
+              <div class="cert-card__meta">
+                <span class="card-chip card-chip--gold">Certificate of Participation</span>
+                <span class="mono-label cert-card__date">04 &ndash; 05 December 2026</span>
+              </div>
+
+              <h3 class="cert-card__title">FUSION 2026</h3>
+              <p class="cert-card__event">24-Hours Hardware Hackathon &ndash; Theme 6: Safety, Security and Disaster
+                Management</p>
+
+              <dl class="cert-card__details">
+                <div>
+                  <dt>Institution</dt>
+                  <dd>KPR Institute of Engineering and Technology</dd>
+                </div>
+                <div>
+                  <dt>Organized by</dt>
+                  <dd>Department of First Year Engineering</dd>
+                </div>
+                <div>
+                  <dt>Recognition</dt>
+                  <dd>Certificate of Participation</dd>
+                </div>
+              </dl>
+
+              <button type="button" class="btn btn--secondary btn--sm" data-open-certificate="2">
+                <svg class="btn__icon btn__icon--lead" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>View Certificate</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------------------------------
+         06. ACHIEVEMENTS & PARTICIPATION SECTION
+         -------------------------------------------------------------------- -->
+    <section class="section section--tinted section-anchor" id="achievements" aria-labelledby="achievements-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-meta">
+            <span class="section-number">06</span>
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="mono-label">ACTIVITIES &amp; PARTICIPATION</span>
+          </div>
+          <h2 class="section-title" id="achievements-heading">Beyond Academics</h2>
+        </header>
+
+        <div class="activities-timeline">
+          <article class="glass-card activity-card reveal" data-spotlight>
+            <div class="activity-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 1 1-6 0V6a3 3 0 0 1 3-3Z" stroke="currentColor"
+                  stroke-width="1.7" />
+                <path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="activity-card__content">
+              <div class="activity-card__top">
+                <span class="mono-label activity-card__index">ACTIVITY 01</span>
+                <span class="meta-pill meta-pill--gold">8 October 2026</span>
+              </div>
+              <h3 class="activity-card__title">Tech Talks &ndash; INVICTUS &rsquo;26.</h3>
+              <p class="activity-card__text">
+                Participated in the National Level Technical Symposium organised by the Mechanical
+                Engineering Association at Government College of Technology, Coimbatore.
+              </p>
+            </div>
+          </article>
+
+          <article class="glass-card activity-card reveal" data-spotlight>
+            <div class="activity-card__icon activity-card__icon--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 7.5 12 3l8 4.5-8 4.5-8-4.5Z" stroke="currentColor" stroke-width="1.7"
+                  stroke-linejoin="round" />
+                <path d="M4 12.5 12 17l8-4.5M4 16.5 12 21l8-4.5" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="activity-card__content">
+              <div class="activity-card__top">
+                <span class="mono-label activity-card__index">ACTIVITY 02</span>
+                <span class="meta-pill meta-pill--gold">8 September 2026</span>
+              </div>
+              <h3 class="activity-card__title">Project Expo &ndash; KPR Institute of Engineering and Technology.</h3>
+              <p class="activity-card__text">
+                Participated in the Project Expo organised by the Department of Science and
+                Humanities.
+              </p>
+              <p class="activity-card__detail">
+                <span class="activity-card__detail-label">Project:</span>
+                Plastic Paver Blocks and Acoustic Panels.
+              </p>
+            </div>
+          </article>
+
+          <article class="glass-card activity-card reveal" data-spotlight>
+            <div class="activity-card__icon activity-card__icon--teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="7" y="7" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.7" />
+                <path
+                  d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <div class="activity-card__content">
+              <div class="activity-card__top">
+                <span class="mono-label activity-card__index">ACTIVITY 03</span>
+                <span class="meta-pill meta-pill--gold">04 &ndash; 05 December 2026</span>
+              </div>
+              <h3 class="activity-card__title">FUSION 2026 &ndash; 24-Hours Hardware Hackathon.</h3>
+              <p class="activity-card__text">
+                Participated in FUSION 2026, a 24-hour hardware hackathon on Theme 6 &ndash;
+                Safety, Security and Disaster Management, organised by the Department of First Year
+                Engineering at KPR Institute of Engineering and Technology.
+              </p>
+              <p class="activity-card__detail">
+                <span class="activity-card__detail-label">Project:</span>
+                RescueLink &ndash; Smart Flood Victim Location and Acknowledgement System.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------------------------------
+         07. LANGUAGES SECTION (ONLY English, Tamil, Kannada)
+         -------------------------------------------------------------------- -->
+    <section class="section section-anchor" id="languages" aria-labelledby="languages-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-meta">
+            <span class="section-number">07</span>
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="mono-label">LANGUAGES</span>
+          </div>
+          <h2 class="section-title" id="languages-heading">Languages I Know</h2>
+        </header>
+
+        <div class="languages-grid">
+          <article class="glass-card language-card reveal" data-spotlight>
+            <div class="language-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4H6.5A2.5 2.5 0 0 1 4 13.5v-8Z"
+                  stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <p class="language-card__native" lang="en">English</p>
+            <h3 class="language-card__name">English</h3>
+          </article>
+
+          <article class="glass-card language-card reveal" data-spotlight>
+            <div class="language-card__icon language-card__icon--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7" />
+                <path d="M3.8 9.5h16.4M3.8 14.5h16.4M12 3.5a13 13 0 0 1 0 17M12 3.5a13 13 0 0 0 0 17"
+                  stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </div>
+            <p class="language-card__native language-card__native--tamil" lang="ta">தமிழ்</p>
+            <h3 class="language-card__name">Tamil</h3>
+          </article>
+
+          <article class="glass-card language-card reveal" data-spotlight>
+            <div class="language-card__icon language-card__icon--gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M4 6h9M8.5 4v2M6 6c.4 3.5 2.5 6.8 6 8.5M11 6c-.5 3.6-2.8 6.8-6.5 8.5M13.5 18.5l3.5-8 3.5 8M14.7 15.8h4.6"
+                  stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <p class="language-card__native language-card__native--kannada" lang="kn">ಕನ್ನಡ</p>
+            <h3 class="language-card__name">Kannada</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------------------------------
+         08. CONTACT SECTION (NO fake contact form)
+         -------------------------------------------------------------------- -->
+    <section class="section section--tinted section-anchor" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section-header section-header--center reveal">
+          <div class="section-meta section-meta--center">
+            <span class="section-number">08</span>
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="mono-label">GET IN TOUCH</span>
+          </div>
+          <h2 class="section-title" id="contact-heading">Let&rsquo;s Connect</h2>
+          <p class="section-subtitle">
+            I&rsquo;m always interested in learning, exploring new opportunities and connecting with
+            people who share an interest in technology.
+          </p>
+        </header>
+
+        <!--
+          UPDATE CONTACT INFORMATION:
+          Edit email, GitHub, and LinkedIn links below and in js/script.js -> CONTACT_EMAIL.
+        -->
+        <div class="contact-card-wrap reveal">
+          <div class="contact-card">
+            <div class="contact-card__grid">
+              <div class="contact-card__intro">
+                <span class="card-chip">Direct Contact</span>
+                <h3 class="contact-card__name">Dhanushia R</h3>
+                <p class="contact-card__role">
+                  B.E. Computer Science and Engineering Student<br />
+                  KPR Institute of Engineering and Technology, Coimbatore
+                </p>
+
+                <div class="contact-card__actions">
+                  <a href="mailto:rajkumardhanushia@gmail.com" class="btn btn--primary">
+                    <svg class="btn__icon btn__icon--lead" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8" />
+                      <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    </svg>
+                    <span>Send an Email</span>
+                  </a>
+                  <button type="button" class="btn btn--secondary" id="copyEmailBtn"
+                    aria-label="Copy email address rajkumardhanushia@gmail.com">
+                    <svg class="btn__icon btn__icon--lead" id="copyEmailIcon" viewBox="0 0 24 24" fill="none"
+                      aria-hidden="true">
+                      <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke="currentColor"
+                        stroke-width="1.8" />
+                    </svg>
+                    <span id="copyEmailLabel">Copy Email</span>
+                  </button>
+                </div>
+                <span class="sr-only" id="copyStatus" aria-live="polite"></span>
+              </div>
+
+              <div class="contact-links">
+                <a href="mailto:rajkumardhanushia@gmail.com" class="contact-link-item">
+                  <span class="contact-link-item__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.7" />
+                      <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span class="contact-link-item__body">
+                    <span class="contact-link-item__label">Email</span>
+                    <span class="contact-link-item__value">rajkumardhanushia@gmail.com</span>
+                  </span>
+                  <svg class="contact-link-item__arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </a>
+
+                <a href="https://github.com/rdhanushia" target="_blank" rel="noopener noreferrer"
+                  class="contact-link-item">
+                  <span class="contact-link-item__icon contact-link-item__icon--blue" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                    </svg>
+                  </span>
+                  <span class="contact-link-item__body">
+                    <span class="contact-link-item__label">GitHub</span>
+                    <span class="contact-link-item__value">github.com/rdhanushia</span>
+                  </span>
+                  <svg class="contact-link-item__arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </a>
+
+                <a href="https://www.linkedin.com/in/dhanushia-r-07a02a431?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
+                  target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                  <span class="contact-link-item__icon contact-link-item__icon--gold" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                    </svg>
+                  </span>
+                  <span class="contact-link-item__body">
+                    <span class="contact-link-item__label">LinkedIn</span>
+                    <span class="contact-link-item__value">in/dhanushia-r-07a02a431</span>
+                  </span>
+                  <svg class="contact-link-item__arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#home" class="brand brand--footer" aria-label="Dhanushia R - Back to top">
+            <span class="brand__monogram">DR<span class="brand__dot">.</span></span>
+          </a>
+          <p class="footer__name">Dhanushia R</p>
+          <p class="footer__role">Computer Science and Engineering Student.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer Navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact">Contact</a>
+          <a href="https://github.com/rdhanushia" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/dhanushia-r-07a02a431?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
+            target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2030 Dhanushia R. All Rights Reserved.</p>
+        <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       PROJECT DETAIL MODAL
+       ====================================================================== -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal="project"></div>
+    <div class="modal__dialog" id="projectModalDialog">
+      <div class="modal__header">
+        <div>
+          <span class="modal__category mono-label" id="projectModalCategory"></span>
+          <h3 class="modal__title" id="projectModalTitle"></h3>
+        </div>
+        <button type="button" class="modal__close" id="projectModalClose" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal__body" id="projectModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       CERTIFICATE LIGHTBOX MODAL
+       ====================================================================== -->
+  <div class="modal modal--lightbox" id="certificateModal" role="dialog" aria-modal="true"
+    aria-labelledby="certificateModalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal="certificate"></div>
+    <div class="lightbox__dialog">
+      <div class="lightbox__header">
+        <div>
+          <h3 class="lightbox__title" id="certificateModalTitle"></h3>
+          <p class="lightbox__subtitle" id="certificateModalSubtitle"></p>
+        </div>
+        <div class="lightbox__controls">
+          <span class="mono-label lightbox__counter" id="certificateCounter">1 / 3</span>
+          <button type="button" class="lightbox__nav-btn" id="certPrevBtn" aria-label="Previous certificate">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <button type="button" class="lightbox__nav-btn" id="certNextBtn" aria-label="Next certificate">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <button type="button" class="modal__close" id="certificateModalClose" aria-label="Close certificate preview">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="lightbox__stage">
+        <img id="certificateModalImg" src="" alt="" />
+        <div class="image-fallback image-fallback--lightbox" id="certificateModalFallback" hidden>
+          <p class="image-fallback__title">Certificate Image Unavailable</p>
+          <p class="image-fallback__hint" id="certificateModalFallbackPath"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
